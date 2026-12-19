@@ -472,7 +472,7 @@ on Bayesian optimization and AI for Science.
 I received a Bachelor’s degree in Mathematics (2017) and a Master’s degree in Applied Mathematics (2020) from 
 <a href="https://mahidol.ac.th">Mahidol University</a>, Thailand. 
 My master’s thesis focused on Bayesian optimization for set-valued input functions under the supervision of 
-<a href="https://sites.google.com/view/tipaluck/">Assoc. Prof. Tipaluck Krityakierne</a>, 
+<a href="https://sites.google.com/view/tipaluck/">Prof. Tipaluck Krityakierne</a>, 
 with co-supervision from 
 <a href="https://ginsbourger.github.io">Prof. David Ginsbourger</a> 
 during my internship at <a href="https://www.idiap.ch/en/">Idiap Research Institute</a>, Switzerland. 
@@ -503,14 +503,14 @@ My research focuses on Bayesian optimization, machine learning, and their applic
 ✈️ Upcoming Travels
 </div>
 
-<div class="travel-date">December 6–12, 2026</div>
+<div class="travel-date">February 5, 2027</div>
 
 <div class="travel-title">
-  <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>
+  <a href="https://aimi.cornell.edu/event/ai-mi-fest/">AI-MI Fest</a>
 </div>
 
 <div class="travel-location">
-Sydney, Australia — attending the main conference and the AI4Mat workshop
+Cornell Tech, Roosevelt Island, New York City — poster: When Does Composite Modeling Improve Multi-Objective Bayesian Optimization for Scientific Design?
 </div>
 
 </div>

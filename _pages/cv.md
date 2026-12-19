@@ -142,7 +142,7 @@ redirect_from:
   <div class="cv-subtitle">Mahidol University, Thailand</div>
   <div class="cv-detail">GPA: 4.00/4.00</div>
   <div class="cv-detail">Thesis: Positive Definite Kernels on Sets of Finite Sets with Applications to Gaussian Process Probabilistic Prediction and Bayesian Optimization.</div>
-  <div class="cv-detail">Advisor: <a href="https://sites.google.com/view/tipaluck/">Assoc. Prof. Tipaluck Krityakierne</a>; co-supervisor: <a href="https://ginsbourger.github.io/">Prof. David Ginsbourger</a></div>
+  <div class="cv-detail">Advisor: <a href="https://sites.google.com/view/tipaluck/">Prof. Tipaluck Krityakierne</a>; co-supervisor: <a href="https://ginsbourger.github.io/">Prof. David Ginsbourger</a></div>
 </div>
 
 <div class="cv-date">2013 – 2017</div>
@@ -169,7 +169,7 @@ redirect_from:
   <div class="cv-title">Research Assistant</div>
   <div class="cv-subtitle">Department of Mathematics, Faculty of Science, Mahidol University, Thailand</div>
   <div class="cv-detail">Topic: Optimization methods for (t, r) broadcast domination problems</div>
-  <div class="cv-detail">Advisor: <a href="https://sites.google.com/view/tipaluck/">Assoc. Prof. Tipaluck Krityakierne</a></div>
+  <div class="cv-detail">Advisor: <a href="https://sites.google.com/view/tipaluck/">Prof. Tipaluck Krityakierne</a></div>
 </div>
 
 <div class="cv-date">March – August, 2019</div>

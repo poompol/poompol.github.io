@@ -110,7 +110,7 @@ redirect_from:
 }
 </style>
 
-<div class="talk-section-title">Upcoming talks</div>
+<div class="talk-section-title">Past talks</div>
 
 <div class="talk-date">December, 2026</div>
 
@@ -148,7 +148,6 @@ redirect_from:
   </div>
 </div>
 
-<div class="talk-section-title">Past talks</div>
 <div class="talk-date">July - August, 2026</div>
 
 <div class="talk-card">
