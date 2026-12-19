@@ -110,6 +110,18 @@ redirect_from:
 }
 </style>
 
+<div class="talk-section-title">Upcoming talks</div>
+
+<div class="talk-date">February, 2027</div>
+
+<div class="talk-card">
+  <div class="talk-title">When Does Composite Modeling Improve Multi-Objective Bayesian Optimization for Scientific Design?</div>
+  <div class="talk-type">Poster Presentation</div>
+  <div class="talk-venue">
+    <a href="https://aimi.cornell.edu/event/ai-mi-fest/">AI-MI Fest</a>, Cornell Tech, Roosevelt Island, New York City
+  </div>
+</div>
+
 <div class="talk-section-title">Past talks</div>
 
 <div class="talk-date">December, 2026</div>
